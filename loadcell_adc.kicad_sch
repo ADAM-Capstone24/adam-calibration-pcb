@@ -10,7 +10,7 @@
 		(rev "${REV}")
 		(company "UW Mechatronics - ADAM Capstone")
 		(comment 1 "Author: ${AUTHOR}")
-		(comment 2 "Reviewed by:")
+		(comment 2 "Reviewed by: ${REVIEWER}")
 		(comment 3 "Notes:")
 	)
 	(lib_symbols
@@ -925,6 +925,286 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Power_Protection:NUP2105L"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 5.715 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "NUP2105L"
+				(at 5.715 0.635 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.715 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
+				(at 3.175 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Dual Line CAN Bus Protector, 24Vrwm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "can esd protection suppression transient"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "NUP2105L_0_0"
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "NUP2105L_0_1"
+				(rectangle
+					(start -4.445 2.54)
+					(end 4.445 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 1.27) (xy -3.175 0.635) (xy -1.905 0.635) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 2.54) (xy -2.54 0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0.635) (xy -2.54 -1.27) (xy 2.54 -1.27) (xy 2.54 0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0.635) (xy -1.905 -0.635) (xy -3.175 -0.635) (xy -2.54 0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0.635) (xy -3.175 1.905) (xy -1.905 1.905) (xy -2.54 0.635) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.905 0.635) (xy 2.54 0.635) (xy 3.175 0.635) (xy 3.81 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0.635) (xy 1.905 -0.635) (xy 3.175 -0.635) (xy 2.54 0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0.635) (xy 3.175 1.905) (xy 1.905 1.905) (xy 2.54 0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NUP2105L_1_1"
+				(pin passive line
+					(at -2.54 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
@@ -1575,7 +1855,7 @@
 	)
 	(rectangle
 		(start 13.97 76.2)
-		(end 49.53 101.6)
+		(end 74.93 101.6)
 		(stroke
 			(width 0)
 			(type dash_dot)
@@ -1682,7 +1962,7 @@
 	)
 	(text "4-WIRE LOAD CELL CONNECTOR"
 		(exclude_from_sim no)
-		(at 31.75 100.33 0)
+		(at 41.91 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1960,6 +2240,16 @@
 	)
 	(wire
 		(pts
+			(xy 29.21 81.28) (xy 36.83 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b296e1f-a15c-4fe0-a649-0fdfa5d617a7")
+	)
+	(wire
+		(pts
 			(xy 17.78 57.15) (xy 17.78 58.42)
 		)
 		(stroke
@@ -2040,7 +2330,7 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 92.71) (xy 21.59 91.44)
+			(xy 52.07 92.71) (xy 52.07 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2090,7 +2380,7 @@
 	)
 	(wire
 		(pts
-			(xy 15.24 86.36) (xy 22.86 86.36)
+			(xy 45.72 86.36) (xy 53.34 86.36)
 		)
 		(stroke
 			(width 0)
@@ -2250,6 +2540,16 @@
 	)
 	(wire
 		(pts
+			(xy 29.21 81.28) (xy 29.21 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84c49cfd-66d0-443b-afd9-fd523caec7db")
+	)
+	(wire
+		(pts
 			(xy 87.63 55.88) (xy 93.98 55.88)
 		)
 		(stroke
@@ -2290,7 +2590,7 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 91.44) (xy 22.86 91.44)
+			(xy 52.07 91.44) (xy 53.34 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2327,6 +2627,16 @@
 			(type default)
 		)
 		(uuid "a667b473-b1c1-4400-96a2-c01805016150")
+	)
+	(wire
+		(pts
+			(xy 16.51 81.28) (xy 24.13 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6b30202-7bbd-48ff-8fe0-89ed92778442")
 	)
 	(wire
 		(pts
@@ -2400,6 +2710,16 @@
 	)
 	(wire
 		(pts
+			(xy 26.67 92.71) (xy 26.67 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7b40f8d-c735-418e-913a-7c8883c4f26f")
+	)
+	(wire
+		(pts
 			(xy 199.39 31.75) (xy 207.01 31.75)
 		)
 		(stroke
@@ -2410,7 +2730,7 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 82.55) (xy 21.59 83.82)
+			(xy 52.07 82.55) (xy 52.07 83.82)
 		)
 		(stroke
 			(width 0)
@@ -2430,13 +2750,23 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 83.82) (xy 22.86 83.82)
+			(xy 52.07 83.82) (xy 53.34 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c4ada54f-6ad4-4034-a62f-145f29f802f1")
+	)
+	(wire
+		(pts
+			(xy 24.13 81.28) (xy 24.13 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d15d4a75-be6d-4df9-b680-369a24fc8cb3")
 	)
 	(wire
 		(pts
@@ -2550,7 +2880,7 @@
 	)
 	(wire
 		(pts
-			(xy 15.24 88.9) (xy 22.86 88.9)
+			(xy 45.72 88.9) (xy 53.34 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2629,6 +2959,16 @@
 		)
 		(uuid "0b17a83d-8724-47b2-9bf9-07cfd950ab90")
 	)
+	(label "SENSE+"
+		(at 36.83 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0cb00ae2-d558-4b75-b8ee-7b150aa2f90c")
+	)
 	(label "SPI.SCLK"
 		(at 41.91 34.29 180)
 		(effects
@@ -2659,6 +2999,16 @@
 		)
 		(uuid "991c828f-491b-43f7-98a7-fc22ed46f8fd")
 	)
+	(label "SENSE-"
+		(at 16.51 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c261eb2a-e549-4456-9ce5-1e5130fcb1e5")
+	)
 	(label "LOAD+"
 		(at 109.22 31.75 0)
 		(effects
@@ -2681,7 +3031,7 @@
 		(uuid "d2dfa19f-0c03-4c74-b798-7b2d53f08132")
 	)
 	(label "SENSE-"
-		(at 15.24 88.9 0)
+		(at 45.72 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2711,7 +3061,7 @@
 		(uuid "e2b6d86c-cff7-4bcd-ad66-d68947f269c2")
 	)
 	(label "SENSE+"
-		(at 15.24 86.36 0)
+		(at 45.72 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2904,7 +3254,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "01dd8f16-d69c-4655-a77e-17c2f6804335")
-		(property "Reference" "R12"
+		(property "Reference" "R11"
 			(at 191.77 25.4 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2957,7 +3307,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C22859"
 			(at 191.77 31.75 90)
 			(hide yes)
 			(show_name no)
@@ -2977,7 +3327,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "R12")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -2994,7 +3344,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1784abe5-dcbb-41bf-9e84-4f18953b493d")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR031"
 			(at 207.01 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -3054,7 +3404,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "#PWR041")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -3071,7 +3421,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2dca20b8-b917-493f-bb54-1b4ebbb0cece")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR032"
 			(at 24.13 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -3131,7 +3481,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "#PWR030")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -3148,7 +3498,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3239d2e1-8543-4e21-a68d-716676e7f176")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR034"
 			(at 93.98 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -3208,7 +3558,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "#PWR035")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -3226,7 +3576,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "397aa44d-a662-4593-b2e2-d30b4e6de169")
-		(property "Reference" "C8"
+		(property "Reference" "C13"
 			(at 83.82 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3281,7 +3631,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1713"
+		(property "LCSC" "C19702"
 			(at 87.63 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3301,7 +3651,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "C8")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -3318,7 +3668,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "43aa50e2-d10c-486a-9a69-5685c2c89e01")
-		(property "Reference" "R9"
+		(property "Reference" "R12"
 			(at 21.59 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3340,7 +3690,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 22.352 36.83 90)
 			(hide yes)
 			(show_name no)
@@ -3373,6 +3723,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 24.13 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "84cd28a7-ade2-4490-baff-e28475283f09")
 		)
@@ -3382,7 +3743,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "R9")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -3399,7 +3760,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "47c3425f-becd-496a-939c-924bc7bdbe2e")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR030"
 			(at 186.69 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -3459,7 +3820,84 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "#PWR039")
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 26.67 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "59176e0e-1473-41f2-bbeb-7742dba5daba")
+		(property "Reference" "#PWR043"
+			(at 26.67 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 26.67 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 26.67 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 26.67 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "67cffe50-ce2a-437a-8ccf-3e02cf49548c")
+		)
+		(instances
+			(project "Adam_Calibration"
+				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -3476,7 +3914,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "597cc034-9a33-40e0-9a95-d77b40aeac17")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR036"
 			(at 17.78 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3536,7 +3974,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "#PWR026")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -3553,7 +3991,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6632c206-ce80-41b1-98ee-0af601215fb3")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR035"
 			(at 120.65 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3613,7 +4051,104 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "#PWR037")
+					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power_Protection:NUP2105L")
+		(at 26.67 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "760d0355-89f3-4ed1-992b-e07ccd863703")
+		(property "Reference" "D5"
+			(at 33.02 86.3599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "NUP2105L"
+			(at 33.02 88.8999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 32.385 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
+			(at 29.845 84.455 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual Line CAN Bus Protector, 24Vrwm"
+			(at 26.67 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14486"
+			(at 26.67 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "43298476-92b7-46a8-9f08-76293bfa6ff2")
+		)
+		(pin "3"
+			(uuid "d15fea36-11f7-4935-8062-54cad9652697")
+		)
+		(pin "1"
+			(uuid "a153f539-6f27-4f21-9ce5-b84634041557")
+		)
+		(instances
+			(project "Adam_Calibration"
+				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -3767,7 +4302,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "85db208e-9928-476d-a875-0849a8281248")
-		(property "Reference" "C9"
+		(property "Reference" "C14"
 			(at 96.52 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3822,7 +4357,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C525499"
+		(property "LCSC" "C14663"
 			(at 100.33 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3842,7 +4377,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "C9")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -3859,7 +4394,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "87397123-b38e-4d59-a53f-90a7e2e0e847")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR029"
 			(at 69.85 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -3919,7 +4454,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "#PWR033")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -3936,7 +4471,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8fbd010d-2870-47d4-b083-d1ab27eedb1a")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR027"
 			(at 125.73 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -3996,7 +4531,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "#PWR038")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -4014,7 +4549,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "95daa7c5-5804-4224-9128-b4030046edbd")
-		(property "Reference" "C11"
+		(property "Reference" "C12"
 			(at 116.84 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4036,7 +4571,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 119.6848 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -4069,6 +4604,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C3872300"
+			(at 120.65 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fe430f2f-0555-48b7-b21e-cda9518cb358")
 		)
@@ -4078,7 +4624,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "C11")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -4095,7 +4641,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "99d25a40-307c-429c-8ddc-7a1cdce58984")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR037"
 			(at 48.26 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4155,7 +4701,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "#PWR031")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -4163,7 +4709,7 @@
 	)
 	(symbol
 		(lib_id "power:+5VA")
-		(at 21.59 82.55 0)
+		(at 52.07 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4172,8 +4718,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9e4b50b5-7845-4099-a625-c837c0edd0d1")
-		(property "Reference" "#PWR028"
-			(at 21.59 86.36 0)
+		(property "Reference" "#PWR041"
+			(at 52.07 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4184,7 +4730,7 @@
 			)
 		)
 		(property "Value" "+5VA"
-			(at 21.59 78.74 0)
+			(at 52.07 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4194,7 +4740,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 21.59 82.55 0)
+			(at 52.07 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4205,7 +4751,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 21.59 82.55 0)
+			(at 52.07 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4216,7 +4762,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5VA\""
-			(at 21.59 82.55 0)
+			(at 52.07 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4232,7 +4778,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "#PWR028")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -4249,7 +4795,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a08f2deb-ca06-4458-9a4b-9da5840205ef")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR039"
 			(at 17.78 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -4309,7 +4855,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "#PWR027")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -4327,7 +4873,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a704b4c5-0d35-41f1-ab5b-6da38276f581")
-		(property "Reference" "C10"
+		(property "Reference" "C9"
 			(at 116.84 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4349,7 +4895,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 119.6848 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -4382,6 +4928,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C3872300"
+			(at 120.65 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ea186aad-1c61-46c6-9684-90a7ab1c57c5")
 		)
@@ -4391,7 +4948,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "C10")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -4399,7 +4956,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
-		(at 27.94 86.36 0)
+		(at 58.42 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4410,7 +4967,7 @@
 		(fields_autoplaced yes)
 		(uuid "b12c8653-edb8-4dd0-a3cd-9200e06dc7ec")
 		(property "Reference" "J2"
-			(at 30.48 86.3599 0)
+			(at 60.96 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4421,7 +4978,7 @@
 			)
 		)
 		(property "Value" "22-27-2041"
-			(at 30.48 88.8999 0)
+			(at 60.96 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4431,8 +4988,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 27.94 86.36 0)
+		(property "Footprint" "Connector_Molex:Molex_KK-254_AE-6410-04A_1x04_P2.54mm_Vertical"
+			(at 58.42 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4443,7 +5000,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 27.94 86.36 0)
+			(at 58.42 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4454,7 +5011,18 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 27.94 86.36 0)
+			(at 58.42 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C504991"
+			(at 58.42 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4497,7 +5065,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b38201c4-2962-42e6-976c-3a3ca2d4cea5")
-		(property "Reference" "C13"
+		(property "Reference" "C10"
 			(at 195.58 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4552,7 +5120,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1713"
+		(property "LCSC" "C19702"
 			(at 199.39 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -4572,7 +5140,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "C13")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -4589,7 +5157,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b69c8376-e7e7-4358-8a7c-8ffe73fac35a")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR033"
 			(at 199.39 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4649,7 +5217,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "#PWR040")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -4667,7 +5235,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ba192912-be55-4184-b208-74165d681a6b")
-		(property "Reference" "C7"
+		(property "Reference" "C15"
 			(at 21.59 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4722,7 +5290,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C525499"
+		(property "LCSC" "C14663"
 			(at 17.78 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4742,7 +5310,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "C7")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -4759,7 +5327,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb3ae7f9-a91b-431d-9cc3-9ffad02cf514")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR028"
 			(at 55.88 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -4819,7 +5387,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "#PWR032")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -4837,7 +5405,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cf51aa89-99ed-484c-9927-5f19ab76509f")
-		(property "Reference" "R11"
+		(property "Reference" "R13"
 			(at 129.54 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4857,7 +5425,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 129.54 42.672 90)
 			(hide yes)
 			(show_name no)
@@ -4890,6 +5458,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C190613"
+			(at 129.54 44.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "cefd8f52-1467-433a-b007-cb83948a631a")
 		)
@@ -4899,7 +5478,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "R11")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -4937,7 +5516,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 129.54 33.528 90)
 			(hide yes)
 			(show_name no)
@@ -4961,6 +5540,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 129.54 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C190613"
+			(at 129.54 31.75 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4997,7 +5587,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dae212ed-bd15-4212-a610-e93a56d6a763")
-		(property "Reference" "C12"
+		(property "Reference" "C11"
 			(at 119.38 36.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5019,7 +5609,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 122.2248 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -5052,6 +5642,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C327087"
+			(at 123.19 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "51f308a8-9a00-4c71-9f4d-7204ee4e0cb9")
 		)
@@ -5061,7 +5662,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "C12")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -5069,7 +5670,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 21.59 92.71 0)
+		(at 52.07 92.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5078,8 +5679,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dbf06453-7406-47ab-9478-7854d6825287")
-		(property "Reference" "#PWR029"
-			(at 21.59 99.06 0)
+		(property "Reference" "#PWR042"
+			(at 52.07 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5090,7 +5691,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 21.59 96.52 0)
+			(at 52.07 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5100,7 +5701,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 21.59 92.71 0)
+			(at 52.07 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5111,7 +5712,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 21.59 92.71 0)
+			(at 52.07 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5122,7 +5723,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 21.59 92.71 0)
+			(at 52.07 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5138,7 +5739,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "#PWR029")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -5155,7 +5756,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e4387ab9-467b-4407-b327-acfcff4376da")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR038"
 			(at 71.12 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -5215,7 +5816,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "#PWR034")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -5310,7 +5911,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ee11c54e-e48c-41e7-8b48-3cdb03d471ae")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR040"
 			(at 93.98 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5370,7 +5971,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/497716de-db90-4a3b-9d88-e1f7aa55daaf"
-					(reference "#PWR036")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)

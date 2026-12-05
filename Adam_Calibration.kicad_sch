@@ -10,10 +10,150 @@
 		(rev "${REV}")
 		(company "UW Mechatronics - ADAM Capstone")
 		(comment 1 "Author: ${AUTHOR}")
-		(comment 2 "Reviewed by:")
+		(comment 2 "Reviewed by: ${REVIEWER}")
 		(comment 3 "Notes:")
 	)
 	(lib_symbols
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Mechanical:MountingHole_Pad"
 			(pin_numbers
 				(hide yes)
@@ -260,15 +400,15 @@
 		(uuid "1e9d2456-7445-484d-ae16-339bacae89d8")
 	)
 	(no_connect
-		(at 69.85 46.99)
+		(at 64.77 50.8)
 		(uuid "484c00ed-19eb-488d-8c74-8b077fd27a2a")
 	)
 	(no_connect
-		(at 59.69 46.99)
+		(at 54.61 50.8)
 		(uuid "ad775171-7291-4261-a6fb-382b2f88218e")
 	)
 	(no_connect
-		(at 69.85 59.69)
+		(at 64.77 63.5)
 		(uuid "d0b2e9aa-d0c0-4099-8622-b8f7346189f0")
 	)
 	(wire
@@ -283,7 +423,17 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 27.94) (xy 90.17 54.61)
+			(xy 78.74 26.67) (xy 99.06 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1af4debe-4068-41ca-a3f5-400110f39411")
+	)
+	(wire
+		(pts
+			(xy 90.17 33.02) (xy 90.17 54.61)
 		)
 		(stroke
 			(width 0)
@@ -293,7 +443,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 57.15) (xy 87.63 33.02)
+			(xy 87.63 57.15) (xy 87.63 35.56)
 		)
 		(stroke
 			(width 0)
@@ -313,6 +463,16 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 29.21) (xy 99.06 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f2d572e-4880-41b5-a5a7-d6b6c00870f1")
+	)
+	(wire
+		(pts
 			(xy 38.1 22.86) (xy 53.34 22.86)
 		)
 		(stroke
@@ -323,13 +483,33 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 27.94) (xy 90.17 27.94)
+			(xy 54.61 72.39) (xy 54.61 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c6ee971-3da8-44ed-9fad-126fc3eacfb6")
+	)
+	(wire
+		(pts
+			(xy 78.74 33.02) (xy 90.17 33.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "2efafbed-8bc1-4569-b8c2-dd29dfe0a2d2")
+	)
+	(wire
+		(pts
+			(xy 54.61 63.5) (xy 54.61 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a1ef6c7-3d1f-4dd2-bb9c-0d509a0a9aa6")
 	)
 	(bus
 		(pts
@@ -343,13 +523,23 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 33.02) (xy 78.74 33.02)
+			(xy 87.63 35.56) (xy 78.74 35.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "4f2f09db-3423-49d1-a871-8a36726847ec")
+	)
+	(wire
+		(pts
+			(xy 38.1 31.75) (xy 53.34 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cd1c45f-d1bd-427d-9768-73b437e1cb9d")
 	)
 	(wire
 		(pts
@@ -363,26 +553,6 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 31.75) (xy 53.34 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7533f8d2-ca8c-4487-9f84-6ab65e79957a")
-	)
-	(wire
-		(pts
-			(xy 78.74 25.4) (xy 99.06 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "761ce821-a6d6-433b-a75b-8ac9a0232bf8")
-	)
-	(wire
-		(pts
 			(xy 99.06 57.15) (xy 87.63 57.15)
 		)
 		(stroke
@@ -390,16 +560,6 @@
 			(type default)
 		)
 		(uuid "8d7dff51-1164-4327-8a18-1635371e59c7")
-	)
-	(wire
-		(pts
-			(xy 95.25 30.48) (xy 95.25 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9750fb8f-dc61-4b39-8d22-4b54568a7d34")
 	)
 	(bus
 		(pts
@@ -411,6 +571,16 @@
 		)
 		(uuid "99f60c01-b694-4685-bdd5-bbb5319f58f7")
 	)
+	(wire
+		(pts
+			(xy 38.1 35.56) (xy 53.34 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2df6626-78e4-4e0d-8a9e-0e36b2361512")
+	)
 	(bus
 		(pts
 			(xy 92.71 22.86) (xy 99.06 22.86)
@@ -420,16 +590,6 @@
 			(type default)
 		)
 		(uuid "b6587b09-608f-4f3a-b162-7c5da9958015")
-	)
-	(wire
-		(pts
-			(xy 78.74 30.48) (xy 95.25 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c13f869b-c76a-4698-8d5b-7f910a7594f1")
 	)
 	(bus
 		(pts
@@ -443,16 +603,6 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 27.94) (xy 99.06 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e69cd111-4a4c-441d-867c-ccb9bd9aa241")
-	)
-	(wire
-		(pts
 			(xy 121.92 25.4) (xy 129.54 25.4)
 		)
 		(stroke
@@ -460,16 +610,6 @@
 			(type default)
 		)
 		(uuid "eb7c8f54-60c8-4b1b-b421-f3d4de757aeb")
-	)
-	(wire
-		(pts
-			(xy 38.1 29.21) (xy 53.34 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ebda33c4-7f61-48a6-af6e-62d808742125")
 	)
 	(wire
 		(pts
@@ -491,9 +631,29 @@
 		)
 		(uuid "ee7ee7ce-15a1-4688-b450-61b06ecb7f60")
 	)
+	(wire
+		(pts
+			(xy 38.1 29.21) (xy 53.34 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef2c52cf-6d26-48fa-a6f2-cbacb5d91c43")
+	)
+	(wire
+		(pts
+			(xy 38.1 38.1) (xy 53.34 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5d69e86-1dea-441e-a323-5d13c360be08")
+	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 59.69 44.45 0)
+		(at 54.61 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -504,7 +664,7 @@
 		(fields_autoplaced yes)
 		(uuid "15c941d4-3dc2-42a8-8e4e-f4cd445332d2")
 		(property "Reference" "H1"
-			(at 62.23 41.9099 0)
+			(at 57.15 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -515,7 +675,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 62.23 44.4499 0)
+			(at 57.15 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -526,7 +686,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO14580_Pad"
-			(at 59.69 44.45 0)
+			(at 54.61 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -537,7 +697,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 44.45 0)
+			(at 54.61 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -548,7 +708,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 59.69 44.45 0)
+			(at 54.61 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -572,7 +732,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 59.69 57.15 0)
+		(at 54.61 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -582,8 +742,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3b374a98-f3e3-414d-88d3-29b391623b26")
-		(property "Reference" "H2"
-			(at 62.23 54.6099 0)
+		(property "Reference" "H3"
+			(at 57.15 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -594,7 +754,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 62.23 57.1499 0)
+			(at 57.15 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -605,7 +765,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO14580_Pad"
-			(at 59.69 57.15 0)
+			(at 54.61 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -616,7 +776,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 57.15 0)
+			(at 54.61 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -627,7 +787,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 59.69 57.15 0)
+			(at 54.61 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -643,7 +803,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313"
-					(reference "H2")
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -651,7 +811,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 69.85 57.15 0)
+		(at 64.77 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -662,7 +822,7 @@
 		(fields_autoplaced yes)
 		(uuid "48889c6d-2480-43ad-aa68-b74bcfdc19a3")
 		(property "Reference" "H4"
-			(at 72.39 54.6099 0)
+			(at 67.31 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -673,7 +833,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 72.39 57.1499 0)
+			(at 67.31 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -684,7 +844,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO14580_Pad"
-			(at 69.85 57.15 0)
+			(at 64.77 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -695,7 +855,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 57.15 0)
+			(at 64.77 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -706,7 +866,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 69.85 57.15 0)
+			(at 64.77 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -730,7 +890,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 69.85 44.45 0)
+		(at 64.77 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -740,8 +900,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c68a576c-6a75-4910-9a38-db22e1992cf2")
-		(property "Reference" "H3"
-			(at 72.39 41.9099 0)
+		(property "Reference" "H2"
+			(at 67.31 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -752,7 +912,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 72.39 44.4499 0)
+			(at 67.31 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -763,7 +923,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO14580_Pad"
-			(at 69.85 44.45 0)
+			(at 64.77 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -774,7 +934,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 44.45 0)
+			(at 64.77 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -785,7 +945,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 69.85 44.45 0)
+			(at 64.77 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -801,7 +961,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313"
-					(reference "H3")
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -809,7 +969,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 59.69 59.69 0)
+		(at 54.61 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -818,8 +978,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e0e7265e-f22c-4b7e-8599-61ef37dc137a")
-		(property "Reference" "#PWR02"
-			(at 59.69 66.04 0)
+		(property "Reference" "#PWR01"
+			(at 54.61 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -830,7 +990,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 59.69 63.5 0)
+			(at 54.61 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -840,7 +1000,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 59.69 0)
+			(at 54.61 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -851,7 +1011,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 59.69 0)
+			(at 54.61 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -862,7 +1022,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 59.69 59.69 0)
+			(at 54.61 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -878,7 +1038,100 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313"
-					(reference "#PWR02")
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 54.61 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fd18893a-98cd-4a95-b9c8-926a5a9bc419")
+		(property "Reference" "R1"
+			(at 57.15 67.3099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0"
+			(at 57.15 69.8499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 52.832 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 54.61 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17168"
+			(at 54.61 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "87bb3206-e10a-4add-b504-59283db9ec07")
+		)
+		(pin "2"
+			(uuid "3e6c692b-f8df-4b2e-a7c1-252125f3e315")
+		)
+		(instances
+			(project "Adam_Calibration"
+				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313"
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -886,7 +1139,7 @@
 	)
 	(sheet
 		(at 19.05 20.32)
-		(size 19.05 13.97)
+		(size 19.05 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -912,7 +1165,7 @@
 			)
 		)
 		(property "Sheetfile" "uart_probe.kicad_sch"
-			(at 19.05 34.8746 0)
+			(at 19.05 41.2246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -962,6 +1215,26 @@
 				(justify right)
 			)
 		)
+		(pin "DIG_IN_A" output
+			(at 38.1 35.56 0)
+			(uuid "ca48e134-c4cb-4fb5-9ab4-b99b1e5b6ed9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DIG_IN_B" output
+			(at 38.1 38.1 0)
+			(uuid "2f36032e-1904-4f7c-8011-e03738d82287")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313"
@@ -972,7 +1245,7 @@
 	)
 	(sheet
 		(at 53.34 20.32)
-		(size 25.4 15.24)
+		(size 25.4 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -998,7 +1271,7 @@
 			)
 		)
 		(property "Sheetfile" "mcu.kicad_sch"
-			(at 53.34 36.1446 0)
+			(at 53.34 41.2246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1039,7 +1312,7 @@
 			)
 		)
 		(pin "~{CS0}" output
-			(at 78.74 25.4 0)
+			(at 78.74 26.67 0)
 			(uuid "cd4257f2-f4c2-42c5-9af1-011d5ce570d2")
 			(effects
 				(font
@@ -1049,7 +1322,7 @@
 			)
 		)
 		(pin "~{CS1}" output
-			(at 78.74 27.94 0)
+			(at 78.74 33.02 0)
 			(uuid "cc7786b5-2927-4627-897a-39f2350c66f4")
 			(effects
 				(font
@@ -1059,7 +1332,7 @@
 			)
 		)
 		(pin "~{DRDY0}" input
-			(at 78.74 30.48 0)
+			(at 78.74 29.21 0)
 			(uuid "dad562a2-2748-4c0d-903f-e3319b073b64")
 			(effects
 				(font
@@ -1069,7 +1342,7 @@
 			)
 		)
 		(pin "~{DRDY1}" input
-			(at 78.74 33.02 0)
+			(at 78.74 35.56 0)
 			(uuid "547e23fb-6111-4e70-b3c4-a9242f395c8e")
 			(effects
 				(font
@@ -1098,6 +1371,26 @@
 				(justify left)
 			)
 		)
+		(pin "DIG_IN_A" input
+			(at 53.34 35.56 180)
+			(uuid "45e80d41-5ba5-4bf2-86d9-a6416b84b0ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DIG_IN_B" input
+			(at 53.34 38.1 180)
+			(uuid "e5ce529d-dc09-4f99-8007-9f32185af396")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313"
@@ -1107,7 +1400,7 @@
 		)
 	)
 	(sheet
-		(at 19.05 40.64)
+		(at 19.05 45.72)
 		(size 20.32 11.43)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1123,7 +1416,7 @@
 		)
 		(uuid "44598c79-64db-4eb8-9614-9ca380e5937f")
 		(property "Sheetname" "Power"
-			(at 19.05 39.9284 0)
+			(at 19.05 45.0084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1134,7 +1427,7 @@
 			)
 		)
 		(property "Sheetfile" "power.kicad_sch"
-			(at 19.05 52.6546 0)
+			(at 19.05 57.7346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1449,7 +1742,7 @@
 			)
 		)
 		(pin "~{CS}" input
-			(at 99.06 25.4 180)
+			(at 99.06 26.67 180)
 			(uuid "6e60587d-2055-475e-bc2b-2f26b92d0137")
 			(effects
 				(font
@@ -1459,7 +1752,7 @@
 			)
 		)
 		(pin "~{DRDY}" output
-			(at 99.06 27.94 180)
+			(at 99.06 29.21 180)
 			(uuid "9fc7c2c8-d63d-412d-9cef-625cb984d73e")
 			(effects
 				(font

@@ -10,7 +10,7 @@
 		(rev "${REV}")
 		(company "UW Mechatronics - ADAM Capstone")
 		(comment 1 "Author: ${AUTHOR}")
-		(comment 2 "Reviewed by:")
+		(comment 2 "Reviewed by: ${REVIEWER}")
 		(comment 3 "Notes:")
 	)
 	(lib_symbols
@@ -3303,7 +3303,7 @@
 	)
 	(rectangle
 		(start 161.29 15.24)
-		(end 281.94 109.22)
+		(end 281.94 111.76)
 		(stroke
 			(width 0)
 			(type dash_dot)
@@ -3398,7 +3398,7 @@
 		)
 		(uuid "5c40192c-e36e-4960-8031-9b77484a1225")
 	)
-	(text "*C3 SHOULD BE 50V X7R MINIMUM*"
+	(text "*C5 SHOULD BE 50V X7R MINIMUM*"
 		(exclude_from_sim no)
 		(at 84.074 49.022 0)
 		(effects
@@ -3432,19 +3432,19 @@
 		)
 		(uuid "9cef44bc-ab94-4cff-8af5-1f9da239ce2d")
 	)
-	(text "STABLE OPERATION FOR\nC_OUT (ON +3V3) ≈ 15.2 uF NOM.\n(~10 uF EFF. AFTER DC BIAS)"
+	(text "STABLE OPERATION FOR C_OUT\n(ON +3V3) ≈ 15.2 uF NOM.\n(~10 uF EFF. AFTER DC BIAS)"
 		(exclude_from_sim no)
-		(at 280.67 62.23 0)
+		(at 280.67 63.5 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.2192 1.2192)
 				(thickness 0.1588)
 			)
 			(justify right)
 		)
 		(uuid "a65b9587-d23c-491c-b8a7-cfb052d980f2")
 	)
-	(text "*C1 MUST BE RATED TO 60 V*\n(+24V GOES UP TO 53.3V)"
+	(text "*C7 MUST BE RATED TO 60 V*\n(+24V GOES UP TO 53.3V)"
 		(exclude_from_sim no)
 		(at 16.51 105.41 0)
 		(effects
@@ -3468,7 +3468,7 @@
 		)
 		(uuid "edb2c3b6-8d14-4b3d-b7a8-61e44a4eb26b")
 	)
-	(text "*C35 REQ. FOR REV.*\n*POLARITY PROTECTION*"
+	(text "*C8 REQ. FOR REV.*\n*POLARITY PROTECTION*"
 		(exclude_from_sim no)
 		(at 31.75 81.28 0)
 		(effects
@@ -3562,10 +3562,10 @@
 		)
 		(uuid "5e4dc319-aec8-458f-9fa7-51d9b40f3976")
 	)
-	(text_box "REGULATED VOLTAGE\n(FOR DIODE CLAMP):\nV = V_REF*(1+R7/R8) = @{round(2.495*(1+${/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f/5727be04-d55f-4c60-b16e-d0e0e3fae9aa:VALUE}/${/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f/0cd987fa-987b-4900-adbb-78c790df7c5a:VALUE}),4)} V\nLDO_MAX (±2% TOL.) = @{round(1.02*3.3,3)} V \n\nPLACE REGULATOR NEAR LDO OUTPUT.\n\nC_OUT (ON +3V3) = 6.21 uF"
+	(text_box "REGULATED VOLTAGE\n(FOR DIODE CLAMP):\nV = V_REF*(1+R3/R5) = @{round(2.495*(1+${/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f/5727be04-d55f-4c60-b16e-d0e0e3fae9aa:VALUE}/${/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f/0cd987fa-987b-4900-adbb-78c790df7c5a:VALUE}),4)} V\nLDO_MAX (±2% TOL.) = @{round(1.02*3.3,3)} V \n\nPLACE REGULATOR NEAR LDO OUTPUT.\n\nC_OUT (ON +3V3) = 15.21 uF (NOM.)"
 		(exclude_from_sim no)
 		(at 187.96 37.1092 0)
-		(size 36.83 20.3053)
+		(size 40.64 20.0408)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -3642,10 +3642,10 @@
 		)
 		(uuid "afae96fd-f84f-4aed-9628-cf48fa5bd070")
 	)
-	(text_box "TL431 CLAMP SINK BUDGET (WORST CASE, ALL FAULTS AT ONCE)\nFAULT: +24 V SHORTED ONTO EVERY CLAMPED INPUT\nVf = 0.60 V (1.25 V MAX)\nV_CLAMP(MIN) = V_SHUNT(MIN) + Vf = 3.42 + 0.60 = 4.02 V\n\nPROX CH0/CH1 (R_TOP @{${R_TOP}/1000}k / R_BOT @{${R_BOT}/1000}k + Rs @{${Rs}/1000}k):\n  V_TH = 24*R_BOT/(R_TOP+R_BOT) = @{round(24*${R_BOT}/(${R_TOP}+${R_BOT}),2)} V\n  R_TH + Rs = @{round((${R_TOP}*${R_BOT}/(${R_TOP}+${R_BOT})+${Rs})/1000,2)} kΩ\n  I = (V_TH − 4.02)/(R_TH + Rs) = @{round(max(0,(24*${R_BOT}/(${R_TOP}+${R_BOT})-4.02)/(${R_TOP}*${R_BOT}/(${R_TOP}+${R_BOT})+${Rs}))*1000,2)} mA EACH\nUART TX (R29 = ${/01121b40-7bd0-4bf5-ba88-6000dd309313/0ee76a58-5905-43e9-a43a-ac7fd6e43632/1fe91622-a894-40f6-bac4-236cb8803c43:VALUE} Ω 2512, CONNECTOR SIDE OF CLAMP):\n  DUET OPTO-PORT PULL-UP = 4.7k => V_LOW = @{round(3.3*${/01121b40-7bd0-4bf5-ba88-6000dd309313/0ee76a58-5905-43e9-a43a-ac7fd6e43632/1fe91622-a894-40f6-bac4-236cb8803c43:VALUE}/(4700+${/01121b40-7bd0-4bf5-ba88-6000dd309313/0ee76a58-5905-43e9-a43a-ac7fd6e43632/1fe91622-a894-40f6-bac4-236cb8803c43:VALUE}),2)} V (< 0.9 V)\n  I = (24 − 4.02)/R29 = @{round((24-4.02)/${/01121b40-7bd0-4bf5-ba88-6000dd309313/0ee76a58-5905-43e9-a43a-ac7fd6e43632/1fe91622-a894-40f6-bac4-236cb8803c43:VALUE}*1000,1)} mA,  P(R29) = @{round((24-4.02)*(24-4.02)/${/01121b40-7bd0-4bf5-ba88-6000dd309313/0ee76a58-5905-43e9-a43a-ac7fd6e43632/1fe91622-a894-40f6-bac4-236cb8803c43:VALUE},2)} W => 2512 (1 W)\nUART RX (R31 = 4.7k, DRIVEN BY DUET 470 Ω PUSH-PULL):\n  I = (24 − 4.02)/4.7k = 4.25 mA,  P(R31) = 85 mW => 0805 MIN.\nZ_PROBE / OUT_0: 2N7002 OPEN-DRAIN NOT CLAMPED = 0 mA\nLOAD CELL: NOT CLAMPED = 0 mA\n------------------------------------------------\nI_FAULT(MAX) = @{round(2*max(0,(24*${R_BOT}/(${R_TOP}+${R_BOT})-4.02)/(${R_TOP}*${R_BOT}/(${R_TOP}+${R_BOT})+${Rs}))*1000+(24-4.02)/${/01121b40-7bd0-4bf5-ba88-6000dd309313/0ee76a58-5905-43e9-a43a-ac7fd6e43632/1fe91622-a894-40f6-bac4-236cb8803c43:VALUE}*1000+4.25,1)} mA   (TL431 I_KA(MAX) = 100 mA)\nP_TL431 = 3.58 V*I_FAULT = @{round(3.58*(2*max(0,(24*${R_BOT}/(${R_TOP}+${R_BOT})-4.02)/(${R_TOP}*${R_BOT}/(${R_TOP}+${R_BOT})+${Rs}))*1000+(24-4.02)/${/01121b40-7bd0-4bf5-ba88-6000dd309313/0ee76a58-5905-43e9-a43a-ac7fd6e43632/1fe91622-a894-40f6-bac4-236cb8803c43:VALUE}*1000+4.25),0)} mW\nP_D13A ≈ 0.9 V*I_TX = @{round(0.9*(24-4.02)/${/01121b40-7bd0-4bf5-ba88-6000dd309313/0ee76a58-5905-43e9-a43a-ac7fd6e43632/1fe91622-a894-40f6-bac4-236cb8803c43:VALUE}*1000,0)} mW (BAV199: 160 mA / 200 mW RATED)\nV_NODE(MAX) = 3.58 + 1.0 (Vf MAX @ 10 mA) = 4.58 V\n3V3 LOAD ABSORBS FAULT CURRENT FIRST; TL431 ONLY\nCONDUCTS WHEN I_FAULT > I_LOAD (E.G. MCU IN RESET)"
+	(text_box "TL431 CLAMP SINK BUDGET (WORST CASE, ALL FAULTS AT ONCE)\nFAULT: +24 V SHORTED ONTO EVERY CLAMPED INPUT\nVf = 0.60 V (1.25 V MAX)\nV_CLAMP(MIN) = V_SHUNT(MIN) + Vf = 3.42 + 0.60 = 4.02 V\n\nPROX CH0/CH1 (R14/R16 = @{${R_TOP}/1000}k / R15/R17 = @{${R_BOT}/1000}k + R34/R37 = @{${Rs}/1000}k):\n  V_TH = 24*R_BOT/(R_TOP+R_BOT) = @{round(24*${R_BOT}/(${R_TOP}+${R_BOT}),2)} V\n  R_TH + Rs = @{round((${R_TOP}*${R_BOT}/(${R_TOP}+${R_BOT})+${Rs})/1000,2)} kΩ\n  I = (V_TH − 4.02)/(R_TH + Rs) = @{round(max(0,(24*${R_BOT}/(${R_TOP}+${R_BOT})-4.02)/(${R_TOP}*${R_BOT}/(${R_TOP}+${R_BOT})+${Rs}))*1000,2)} mA EACH\nUART TX (R40 = ${/01121b40-7bd0-4bf5-ba88-6000dd309313/0ee76a58-5905-43e9-a43a-ac7fd6e43632/1fe91622-a894-40f6-bac4-236cb8803c43:VALUE} Ω 2512, CONNECTOR SIDE OF CLAMP):\n  DUET OPTO-PORT PULL-UP = 4.7k => V_LOW = @{round(3.3*${/01121b40-7bd0-4bf5-ba88-6000dd309313/0ee76a58-5905-43e9-a43a-ac7fd6e43632/1fe91622-a894-40f6-bac4-236cb8803c43:VALUE}/(4700+${/01121b40-7bd0-4bf5-ba88-6000dd309313/0ee76a58-5905-43e9-a43a-ac7fd6e43632/1fe91622-a894-40f6-bac4-236cb8803c43:VALUE}),2)} V (< 0.9 V)\n  I = (24 − 4.02)/R40 = @{round((24-4.02)/${/01121b40-7bd0-4bf5-ba88-6000dd309313/0ee76a58-5905-43e9-a43a-ac7fd6e43632/1fe91622-a894-40f6-bac4-236cb8803c43:VALUE}*1000,1)} mA,  P(R40) = @{round((24-4.02)*(24-4.02)/${/01121b40-7bd0-4bf5-ba88-6000dd309313/0ee76a58-5905-43e9-a43a-ac7fd6e43632/1fe91622-a894-40f6-bac4-236cb8803c43:VALUE},2)} W => 2512 (1 W)\nUART RX (R41 = @{${R_RX}/1000}k, DRIVEN BY DUET 470 Ω PUSH-PULL):\n  I = (24 − 4.02)/R41 = @{round((24-4.02)/${R_RX}*1000,2)} mA,  P(R41) = @{round((24-4.02)*(24-4.02)/${R_RX}*1000,0)} mW => 0805 MIN, 1206 FOR 28.8 V\nZ_CONTACT / OUT_0: 2N7002 OPEN-DRAIN (Q2/Q3, R18/R19) NOT CLAMPED = 0 mA\nLOAD CELL: NOT CLAMPED = 0 mA\n------------------------------------------------\nI_FAULT(MAX) = @{round(2*max(0,(24*${R_BOT}/(${R_TOP}+${R_BOT})-4.02)/(${R_TOP}*${R_BOT}/(${R_TOP}+${R_BOT})+${Rs}))*1000+(24-4.02)/${/01121b40-7bd0-4bf5-ba88-6000dd309313/0ee76a58-5905-43e9-a43a-ac7fd6e43632/1fe91622-a894-40f6-bac4-236cb8803c43:VALUE}*1000+(24-4.02)/${R_RX}*1000,1)} mA   (TL431 U3 I_KA(MAX) = 100 mA)\nP_TL431 = 3.58 V*I_FAULT = @{round(3.58*(2*max(0,(24*${R_BOT}/(${R_TOP}+${R_BOT})-4.02)/(${R_TOP}*${R_BOT}/(${R_TOP}+${R_BOT})+${Rs}))*1000+(24-4.02)/${/01121b40-7bd0-4bf5-ba88-6000dd309313/0ee76a58-5905-43e9-a43a-ac7fd6e43632/1fe91622-a894-40f6-bac4-236cb8803c43:VALUE}*1000+(24-4.02)/${R_RX}*1000),0)} mW\nP_D17 ≈ 0.9 V*I_TX = @{round(0.9*(24-4.02)/${/01121b40-7bd0-4bf5-ba88-6000dd309313/0ee76a58-5905-43e9-a43a-ac7fd6e43632/1fe91622-a894-40f6-bac4-236cb8803c43:VALUE}*1000,0)} mW (BAV199: 160 mA / 200 mW RATED)\nV_NODE(MAX) = 3.58 + 1.0 (Vf MAX @ 10 mA) = 4.58 V\n3V3 LOAD ABSORBS FAULT CURRENT FIRST; TL431 ONLY\nCONDUCTS WHEN I_FAULT > I_LOAD (E.G. MCU IN RESET)\nSIM (ELECTRICAL-02): 33.0 mA total, 30.7 mA TL431, rail 3.512 V at 24 V"
 		(exclude_from_sim no)
 		(at 162.56 58.8038 0)
-		(size 77.47 48.9301)
+		(size 88.9 50.9748)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -6152,9 +6152,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "026c5f37-7abf-4fbf-b556-b6a9d5e93997")
 		(property "Reference" "TP3"
@@ -6180,7 +6180,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 130.81 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -6232,9 +6232,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "04bf5b76-de5a-4d0d-85e3-52386093afbc")
 		(property "Reference" "TP4"
@@ -6260,7 +6260,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 137.16 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -6316,7 +6316,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "092cd9e1-8a8c-495d-97da-2b3d119df48f")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR020"
 			(at 96.52 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -6376,7 +6376,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR015")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -6394,7 +6394,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0cc9dee3-84cf-4953-85fd-a2bc07e6dc8b")
-		(property "Reference" "C3"
+		(property "Reference" "C5"
 			(at 60.96 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6449,7 +6449,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32071"
+		(property "LCSC" "C50254"
 			(at 57.15 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -6469,7 +6469,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "C3")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -6487,7 +6487,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0cd987fa-987b-4900-adbb-78c790df7c5a")
-		(property "Reference" "R8"
+		(property "Reference" "R5"
 			(at 172.72 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6509,7 +6509,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 168.402 44.45 90)
 			(hide yes)
 			(show_name no)
@@ -6542,6 +6542,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 170.18 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8233a306-51ef-4d13-a269-240b07e07af7")
 		)
@@ -6551,7 +6562,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "R8")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -6569,7 +6580,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "15eb0718-7b18-4c2e-93b3-965c38752c52")
-		(property "Reference" "R3"
+		(property "Reference" "R9"
 			(at 62.23 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6624,7 +6635,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14675"
+		(property "LCSC" "C25803"
 			(at 59.69 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -6644,7 +6655,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "R3")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -6662,7 +6673,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "20eddd04-1724-4d66-b565-1a4f77074d7b")
-		(property "Reference" "R5"
+		(property "Reference" "R7"
 			(at 139.7 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6737,7 +6748,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "R5")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -6754,7 +6765,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "21c9a417-7a71-406f-a01c-1efdaa0af620")
-		(property "Reference" "#FLG04"
+		(property "Reference" "#FLG01"
 			(at 146.685 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -6815,7 +6826,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#FLG04")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -6833,7 +6844,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "22639f39-1edf-454e-b301-b83027d7aa27")
-		(property "Reference" "D4"
+		(property "Reference" "D3"
 			(at 151.13 70.1674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6919,7 +6930,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "D4")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -6936,7 +6947,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "27ea9954-225b-4e20-91ea-8d3a1551c69f")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR017"
 			(at 147.32 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -6996,7 +7007,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR021")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -7137,7 +7148,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d0685c8-a725-4642-b915-56e617974a17")
-		(property "Reference" "D15"
+		(property "Reference" "D4"
 			(at 63.5 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7192,6 +7203,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C115251"
+			(at 69.85 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "26a4d805-6d06-41f2-ac37-eb93fbdde80e")
 		)
@@ -7201,7 +7223,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "D15")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -7219,7 +7241,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "43629ed5-d42f-4572-a31e-82aea141337a")
-		(property "Reference" "R4"
+		(property "Reference" "R6"
 			(at 129.54 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7241,7 +7263,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 125.222 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -7274,7 +7296,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17414"
+		(property "LCSC" "C25804"
 			(at 127 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -7294,7 +7316,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "R4")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -7312,7 +7334,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "44902c5d-9f9f-48c2-b209-58ae98efbd41")
-		(property "Reference" "D3"
+		(property "Reference" "D2"
 			(at 140.97 70.1674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7398,7 +7420,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "D3")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -7416,7 +7438,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "46893cfd-1dbb-4530-8f4e-8a5836d89b23")
-		(property "Reference" "R2"
+		(property "Reference" "R4"
 			(at 22.86 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7491,7 +7513,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "R2")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -7508,7 +7530,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "469d3117-4ccd-4b99-b834-1fedd84e35f5")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR014"
 			(at 175.26 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -7568,7 +7590,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR025")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -7586,7 +7608,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "47526878-6d15-4c30-878c-3375e00d4678")
-		(property "Reference" "C2"
+		(property "Reference" "C1"
 			(at 43.18 16.51 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7606,7 +7628,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 46.99 23.1648 0)
 			(hide yes)
 			(show_name no)
@@ -7639,7 +7661,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C525499"
+		(property "LCSC" "C1525"
 			(at 43.18 24.13 90)
 			(hide yes)
 			(show_name no)
@@ -7659,7 +7681,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "C2")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -7677,7 +7699,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4b83df40-3b91-4700-ba1d-600e96ce0a7c")
-		(property "Reference" "C5"
+		(property "Reference" "C2"
 			(at 110.49 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7732,7 +7754,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C458913"
+		(property "LCSC" "C15849"
 			(at 114.3 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -7752,7 +7774,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "C5")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -7769,7 +7791,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4eb0fbd9-b240-4562-a794-feffb1248d81")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR016"
 			(at 137.16 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -7829,7 +7851,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR019")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -7846,7 +7868,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "50ada7d9-f860-47da-b2f7-7aeeeeeff752")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR07"
 			(at 69.85 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -7906,7 +7928,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR011")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -7924,7 +7946,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "55b76e92-f827-4126-a3ea-86eebea06dfd")
-		(property "Reference" "U2"
+		(property "Reference" "U1"
 			(at 132.08 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8039,7 +8061,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "U2")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -8057,7 +8079,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5727be04-d55f-4c60-b16e-d0e0e3fae9aa")
-		(property "Reference" "R7"
+		(property "Reference" "R3"
 			(at 172.72 33.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8079,7 +8101,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 168.402 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -8112,6 +8134,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C407585"
+			(at 170.18 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "dd220c90-79cd-4fbe-9688-4297d36260af")
 		)
@@ -8121,7 +8154,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "R7")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -8138,7 +8171,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5a6f976a-29a1-4325-a3b2-f8a43676200a")
-		(property "Reference" "U1"
+		(property "Reference" "U2"
 			(at 43.18 39.878 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8256,7 +8289,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "U1")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -8273,7 +8306,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "605fb050-05b8-45cc-aed8-a4d3c3bd09e0")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR011"
 			(at 87.63 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8333,7 +8366,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR014")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -8345,9 +8378,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "62718cb0-f1e7-4cd8-bd66-3242ba8396a1")
 		(property "Reference" "TP2"
@@ -8373,7 +8406,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 125.73 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -8430,7 +8463,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "692d3f23-6401-4bc0-b250-fc98d9057b8b")
-		(property "Reference" "C34"
+		(property "Reference" "C6"
 			(at 73.66 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8452,7 +8485,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 70.8152 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -8485,6 +8518,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 69.85 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5c7c865f-95ed-4e02-9eec-f7cc6397830d")
 		)
@@ -8494,7 +8538,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "C34")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -8638,7 +8682,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6a76e293-06c8-467e-aeca-b6c6f165d613")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR021"
 			(at 29.21 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -8698,7 +8742,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR08")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -8715,7 +8759,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7bf9f10b-18de-49dc-a448-ccc9f9646cff")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR06"
 			(at 87.63 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -8775,7 +8819,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR013")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -8793,7 +8837,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7f64eac3-b869-4961-aa04-77fc2bd58842")
-		(property "Reference" "R1"
+		(property "Reference" "R2"
 			(at 22.86 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8868,7 +8912,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "R1")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -8885,7 +8929,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7fd57ac7-822d-4823-b136-bd7494f584df")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR04"
 			(at 144.78 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -8945,7 +8989,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR022")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -8985,7 +9029,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:CONN-SMD_A2501WR-S-2P"
+		(property "Footprint" "Connector_Molex:Molex_KK-254_AE-6410-02A_1x02_P2.54mm_Vertical"
 			(at 102.87 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -9018,7 +9062,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C273220"
+		(property "LCSC" "C293316"
 			(at 102.87 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -9056,7 +9100,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "88d96f54-62c6-4e08-9bc2-b4233596e548")
-		(property "Reference" "C6"
+		(property "Reference" "C3"
 			(at 148.59 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9078,7 +9122,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 145.7452 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -9111,7 +9155,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C19702"
 			(at 144.78 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -9131,7 +9175,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "C6")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -9148,7 +9192,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "90f421df-fff5-434a-94dd-805794841413")
-		(property "Reference" "#FLG02"
+		(property "Reference" "#FLG04"
 			(at 27.305 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -9209,7 +9253,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#FLG02")
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -9226,7 +9270,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "99b67ced-6bb4-40c8-8957-c372ab962e95")
-		(property "Reference" "C1"
+		(property "Reference" "C7"
 			(at 22.606 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9248,7 +9292,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.9"
+		(property "Footprint" "Capacitor_SMD:C_Elec_8x10.2"
 			(at 30.1752 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -9281,7 +9325,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C128458"
+		(property "LCSC" "C1881658"
 			(at 29.21 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -9301,7 +9345,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "C1")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -9318,7 +9362,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9bd924c0-af87-4cd8-8f20-fcf3bfe0236e")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR02"
 			(at 20.32 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -9378,7 +9422,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR05")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -9395,7 +9439,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a27a6e7a-cda0-4e3d-aec3-37176901a1d1")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR013"
 			(at 63.5 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -9455,7 +9499,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR012")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -9473,7 +9517,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a3287980-afea-46fb-9b8b-fe66d58c73bd")
-		(property "Reference" "R6"
+		(property "Reference" "R8"
 			(at 149.86 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9548,7 +9592,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "R6")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -9565,7 +9609,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a769128c-8099-49d4-b6fb-2f9217d871b0")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR05"
 			(at 175.26 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -9625,7 +9669,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR024")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -9642,7 +9686,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a8ad59e9-f4bd-425a-80c6-a490d9eb52aa")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR015"
 			(at 127 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -9702,7 +9746,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR018")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -9719,7 +9763,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aad1fda3-725e-4726-8113-c56eeeee5463")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR018"
 			(at 29.21 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9779,7 +9823,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR07")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -9791,9 +9835,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "b0e8c2cb-3b88-4065-be5a-bb40e2ab6c5c")
 		(property "Reference" "TP1"
@@ -9819,7 +9863,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 120.65 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -9875,7 +9919,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b1265a23-4c1c-45c2-b952-80312d7b75f0")
-		(property "Reference" "#PWR091"
+		(property "Reference" "#PWR025"
 			(at 142.24 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -9935,7 +9979,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR091")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -9952,7 +9996,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b25c33d9-d897-460f-bc9c-856551305add")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR09"
 			(at 144.78 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -10012,7 +10056,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR023")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -10029,7 +10073,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b5419673-ab94-4855-b5da-d7f66b51214d")
-		(property "Reference" "#PWR085"
+		(property "Reference" "#PWR023"
 			(at 130.81 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -10089,7 +10133,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR085")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -10162,7 +10206,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1849"
+		(property "LCSC" "C87996"
 			(at 87.63 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -10200,7 +10244,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bd1c359f-b134-465a-803b-ce892c9a78cf")
-		(property "Reference" "C35"
+		(property "Reference" "C8"
 			(at 52.07 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10222,7 +10266,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 49.2252 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -10255,6 +10299,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C285099"
+			(at 48.26 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "732deb95-773e-42c6-aad3-afc8675c80a6")
 		)
@@ -10264,7 +10319,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "C35")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -10281,7 +10336,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c0448e91-25d1-4b34-b375-74a8303a4b4c")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR019"
 			(at 137.16 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -10341,7 +10396,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR020")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -10379,7 +10434,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Sunlord_SWPA4030S"
+		(property "Footprint" "Inductor_SMD:L_Sunlord_SWPA6045S"
 			(at 58.42 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -10412,7 +10467,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C83470"
+		(property "LCSC" "C83451"
 			(at 58.42 30.48 90)
 			(hide yes)
 			(show_name no)
@@ -10449,7 +10504,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d03f629e-f05c-447e-abaf-7aefb2adfc6c")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR026"
 			(at 59.69 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -10509,7 +10564,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR010")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -10526,7 +10581,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d7e1692b-ec77-44e0-a058-89a3e83fcce4")
-		(property "Reference" "#PWR090"
+		(property "Reference" "#PWR024"
 			(at 135.89 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -10586,7 +10641,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR090")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -10603,7 +10658,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d8f90dcd-a4f7-4a1d-b758-d7e3240edc63")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR03"
 			(at 114.3 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -10663,7 +10718,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR016")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -10680,7 +10735,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dbdc8457-521b-44d3-8924-72c446a452c3")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR08"
 			(at 30.48 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10740,7 +10795,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR09")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -10769,7 +10824,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BZT52C15_C2104"
+		(property "Value" "BZT52C15"
 			(at 35.814 85.344 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10940,6 +10995,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C144392"
+			(at 180.34 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "2d31f4f5-7bea-4d2c-8005-afa321720272")
 		)
@@ -10969,7 +11035,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f71df778-29ae-4897-9cbd-90d722903be0")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR012"
 			(at 20.32 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -11029,7 +11095,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR06")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -11047,7 +11113,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "faea7202-6278-4b26-9b52-fdc04ecec3ce")
-		(property "Reference" "D2"
+		(property "Reference" "D1"
 			(at 130.81 70.1674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11133,7 +11199,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "D2")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -11150,7 +11216,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fc0b16bc-cc9b-4504-bce8-3b2c37296124")
-		(property "Reference" "#FLG01"
+		(property "Reference" "#FLG03"
 			(at 27.305 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -11211,7 +11277,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#FLG01")
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -11228,7 +11294,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd34fa39-50f3-452b-9cf5-d5b52a5969d3")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR010"
 			(at 114.3 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -11288,7 +11354,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR017")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -11305,7 +11371,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd4b0d93-3565-4833-9b30-ead7ce070638")
-		(property "Reference" "#PWR084"
+		(property "Reference" "#PWR022"
 			(at 125.73 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -11365,7 +11431,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#PWR084")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -11383,7 +11449,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ffa9bf2c-7f9f-462f-b375-99b5dd908662")
-		(property "Reference" "#FLG03"
+		(property "Reference" "#FLG02"
 			(at 89.535 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -11444,7 +11510,7 @@
 		(instances
 			(project "Adam_Calibration"
 				(path "/01121b40-7bd0-4bf5-ba88-6000dd309313/44598c79-64db-4eb8-9614-9ca380e5937f"
-					(reference "#FLG03")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
