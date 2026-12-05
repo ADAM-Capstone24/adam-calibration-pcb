@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "ADAM Calibration Board")
-		(date "2026-11-23")
+		(date "2026-12-05")
 		(rev "${REV}")
 		(company "UW Mechatronics - ADAM Capstone")
 		(comment 1 "Author: ${AUTHOR}")
@@ -3918,6 +3918,7 @@
 	(symbol
 		(lib_id "Power_Protection:NUP2105L")
 		(at 64.77 95.25 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3927,16 +3928,6 @@
 		(dnp no)
 		(uuid "a5bdd826-144e-4c0b-8356-fe1e53b196f8")
 		(property "Reference" "D19"
-			(at 64.77 101.6 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "NUP2105L"
 			(at 64.77 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3946,8 +3937,18 @@
 				)
 			)
 		)
+		(property "Value" "NUP2105L"
+			(at 64.77 101.6 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 63.5 100.965 0)
+			(at 63.5 89.535 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3959,7 +3960,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-			(at 67.945 98.425 0)
+			(at 67.945 92.075 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4543,6 +4544,7 @@
 	(symbol
 		(lib_id "Power_Protection:NUP2105L")
 		(at 64.77 86.36 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4550,19 +4552,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f1f49d60-1fb9-443f-849a-35d2c8b19bcc")
 		(property "Reference" "D18"
-			(at 64.77 77.47 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "NUP2105L"
 			(at 64.77 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4572,8 +4563,18 @@
 				)
 			)
 		)
+		(property "Value" "NUP2105L"
+			(at 64.77 77.47 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 63.5 92.075 0)
+			(at 63.5 80.645 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4585,7 +4586,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-			(at 67.945 89.535 0)
+			(at 67.945 83.185 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

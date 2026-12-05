@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "ADAM Calibration Board")
-		(date "2026-11-23")
+		(date "2026-12-05")
 		(rev "${REV}")
 		(company "UW Mechatronics - ADAM Capstone")
 		(comment 1 "Author: ${AUTHOR}")
