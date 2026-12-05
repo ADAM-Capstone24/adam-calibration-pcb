@@ -603,7 +603,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "Adam_Calibration.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
