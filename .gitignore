@@ -34,3 +34,8 @@ fab/
 
 # DRC/ERC reports
 *.rpt
+
+# Renders, PDFs, BOM exports
+*.png
+*.pdf
+bom/
