@@ -31,3 +31,6 @@ fab/
 *.zip
 # ...but keep the Fabrication Toolkit gerber zip
 !production/*.zip
+
+# DRC/ERC reports
+*.rpt

@@ -10915,6 +10915,16 @@
 		)
 		(uuid "ee35f44e-3ec7-43f3-a841-d07e6069dfdc")
 	)
+	(label "24V_FUSED"
+		(at 86.36 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fe4048e0-e7ac-4c23-987e-39130b513430")
+	)
 	(hierarchical_label "V_SENSE-"
 		(shape output)
 		(at 66.04 78.74 0)

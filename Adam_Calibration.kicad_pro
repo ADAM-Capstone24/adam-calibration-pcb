@@ -74,9 +74,23 @@
           "gap": 0.0,
           "via_gap": 0.0,
           "width": 0.0
+        },
+        {
+          "gap": 0.2,
+          "via_gap": 0.0,
+          "width": 0.2
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "lib_footprint_mismatch|75080000|64480000|16c2efa2-3f63-4058-89e1-ea5d284f0eab|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|79920000|110020000|2f67bf66-3b61-4a60-aac7-cdc31ff3f023|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -214,7 +228,11 @@
       ],
       "track_widths": [
         0.0,
-        0.4
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.8
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -246,6 +264,14 @@
         {
           "diameter": 0.0,
           "drill": 0.0
+        },
+        {
+          "diameter": 0.6,
+          "drill": 0.3
+        },
+        {
+          "diameter": 0.8,
+          "drill": 0.4
         }
       ],
       "zones_allow_external_fillets": false
@@ -531,21 +557,48 @@
         "wire_width": 6
       },
       {
+        "clearance": 0.3,
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.2,
         "line_style": 1,
         "name": "Analog_Diff",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 3,
         "schematic_color": "rgb(152, 57, 255)",
         "tuning_profile": ""
       },
       {
-        "clearance": 0.4,
+        "clearance": 0.2,
+        "name": "GND",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.2,
         "name": "Power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.4,
-        "tuning_profile": ""
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.3,
+        "name": "Power_24V",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.8,
+        "via_drill": 0.4
       }
     ],
     "meta": {
@@ -592,8 +645,28 @@
     },
     "netclass_patterns": [
       {
-        "netclass": "Power",
+        "netclass": "Power_24V",
         "pattern": "*24V*"
+      },
+      {
+        "netclass": "GND",
+        "pattern": "*GND*"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "*+5V*"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "*+3V3*"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "*VDDA*"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "*SW)"
       }
     ]
   },
