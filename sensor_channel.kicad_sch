@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "ADAM Calibration Board")
-		(date "2026-11-23")
+		(date "2026-12-05")
 		(rev "${REV}")
 		(company "UW Mechatronics - ADAM Capstone")
 		(comment 1 "Author: ${AUTHOR}")
@@ -10915,6 +10915,16 @@
 		)
 		(uuid "ee35f44e-3ec7-43f3-a841-d07e6069dfdc")
 	)
+	(label "24V_FUSED"
+		(at 86.36 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fe4048e0-e7ac-4c23-987e-39130b513430")
+	)
 	(hierarchical_label "V_SENSE-"
 		(shape output)
 		(at 66.04 78.74 0)
@@ -11551,9 +11561,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "523cd0c3-772d-41d8-90f2-9d7158d6be3d")
 		(property "Reference" "J3"

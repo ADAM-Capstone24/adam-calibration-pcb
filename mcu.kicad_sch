@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "ADAM Calibration Board")
-		(date "2026-11-23")
+		(date "2026-12-05")
 		(rev "${REV}")
 		(company "UW Mechatronics - ADAM Capstone")
 		(comment 1 "Author: ${AUTHOR}")
@@ -3194,16 +3194,6 @@
 		)
 		(uuid "38cb54a5-691c-4608-afd2-4312e0c1054e")
 	)
-	(text "*SACRIFICIAL PULL-UP RES.*"
-		(exclude_from_sim no)
-		(at 189.23 33.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "3cfbf1bf-2bbf-4e48-82b1-6ccc66a32854")
-	)
 	(text "EXT"
 		(exclude_from_sim no)
 		(at 247.65 53.34 0)
@@ -3313,6 +3303,16 @@
 		)
 		(uuid "80925e44-2699-45be-8328-d5af61aa2985")
 	)
+	(text "*MUST CONNECT TO*\n*NON-OPTO INPUT (V2.1)*"
+		(exclude_from_sim no)
+		(at 190.5 31.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "8530021e-9882-473d-9a04-76738247e5f6")
+	)
 	(text "IN"
 		(exclude_from_sim no)
 		(at 228.6 34.29 0)
@@ -3384,7 +3384,7 @@
 		)
 		(uuid "c74e85bd-9826-4c46-a1b4-b6864fd9c995")
 	)
-	(text "FAIL-SAFE ACTIVE LOW GPIO OUT *MUST CONNECT TO NON-OPTO (V2.1)*"
+	(text "FAIL-SAFE ACTIVE LOW GPIO OUT"
 		(exclude_from_sim no)
 		(at 154.94 17.78 0)
 		(effects
@@ -6739,7 +6739,7 @@
 		)
 		(uuid "03c997ec-ff39-46e4-bd31-87faac0671cf")
 	)
-	(label "GPIO_0"
+	(label "GPIO_2"
 		(at 154.94 88.9 0)
 		(effects
 			(font
@@ -6809,7 +6809,7 @@
 		)
 		(uuid "187282bf-8a9f-48ce-ad8f-ff6f6675fb0f")
 	)
-	(label "GPIO_5"
+	(label "GPIO_3"
 		(at 222.25 93.98 180)
 		(effects
 			(font
@@ -6829,7 +6829,7 @@
 		)
 		(uuid "272a927a-e470-4292-afb0-0de9a38a47b4")
 	)
-	(label "GPIO_3"
+	(label "GPIO_5"
 		(at 222.25 88.9 180)
 		(effects
 			(font
@@ -6970,7 +6970,7 @@
 		)
 		(uuid "90e56d03-1afd-4f31-ba02-db4fdb3e1f1d")
 	)
-	(label "SWCLK"
+	(label "SWDIO"
 		(at 68.58 137.16 0)
 		(effects
 			(font
@@ -7020,7 +7020,7 @@
 		)
 		(uuid "a27e28bd-0d76-401e-8159-ba44b7ba2036")
 	)
-	(label "GPIO_2"
+	(label "GPIO_0"
 		(at 154.94 93.98 0)
 		(effects
 			(font
@@ -7040,7 +7040,7 @@
 		)
 		(uuid "adbef054-546a-4714-b1f7-b3b7683cfe8c")
 	)
-	(label "SWDIO"
+	(label "SWCLK"
 		(at 68.58 134.62 0)
 		(effects
 			(font
@@ -7187,7 +7187,7 @@
 		)
 		(uuid "40061fb7-2d8d-470a-b123-faa4f2b3b19d")
 	)
-	(hierarchical_label "DIG_IN_A"
+	(hierarchical_label "DIG_IN_B"
 		(shape input)
 		(at 80.01 31.75 0)
 		(effects
@@ -7209,7 +7209,7 @@
 		)
 		(uuid "51ae59ff-e83d-4118-9b0e-55b5eee8583e")
 	)
-	(hierarchical_label "DIG_IN_B"
+	(hierarchical_label "DIG_IN_A"
 		(shape input)
 		(at 80.01 34.29 0)
 		(effects
